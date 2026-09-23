@@ -14022,6 +14022,7 @@
    },
    "getsellerofrecord": {},
    "listbillingviews": {},
+   "listbillingviewsegments": {},
    "listenterprisesupportlinkedaccountcharges": {},
    "listsourceviewsforbillingview": {
     "Resources": [
@@ -14145,6 +14146,7 @@
      "billinggroup"
     ]
    },
+   "getbillingtransferpreference": {},
    "listaccountassociations": {},
    "listbillinggroupcostreports": {},
    "listbillinggroups": {},
@@ -14200,6 +14202,7 @@
      "billinggroup"
     ]
    },
+   "updatebillingtransferpreference": {},
    "updatecustomlineitem": {
     "Resources": [
      "customlineitem"
@@ -19855,6 +19858,7 @@
  },
  "cloudwatch": {
   "Actions": {
+   "assumeaccessprofile": {},
    "batchgetservicelevelindicatorreport": {},
    "batchgetservicelevelobjectivebudgetreport": {
     "Resources": [
@@ -19862,7 +19866,30 @@
     ]
    },
    "callwithbearertoken": {},
+   "createaccessgrant": {},
+   "createaccessprofile": {},
+   "createalert": {},
+   "createdomain": {},
+   "createdomainaccessgrantfororganization": {},
+   "createdomainfororganization": {},
+   "createingestionendpoint": {},
+   "createintegration": {},
+   "createomnidashboard": {},
+   "createomnithread": {},
+   "createonetimedeeplinkcode": {},
    "createservicelevelobjective": {},
+   "createspace": {},
+   "createview": {},
+   "deleteaccessgrant": {
+    "Resources": [
+     "access-grant"
+    ]
+   },
+   "deleteaccessprofile": {
+    "Resources": [
+     "access-profile"
+    ]
+   },
    "deletealarmmuterule": {
     "Resources": [
      "alarm-mute-rule"
@@ -19873,10 +19900,35 @@
      "alarm"
     ]
    },
+   "deletealert": {
+    "Resources": [
+     "alert"
+    ]
+   },
    "deleteanomalydetector": {},
    "deletedashboards": {
     "Resources": [
      "dashboard"
+    ]
+   },
+   "deletedomain": {
+    "Resources": [
+     "domain"
+    ]
+   },
+   "deletedomainaccessgrantfororganization": {
+    "Resources": [
+     "organization-access-grant"
+    ]
+   },
+   "deletedomainfororganization": {
+    "Resources": [
+     "organization-domain"
+    ]
+   },
+   "deleteingestionendpoint": {
+    "Resources": [
+     "ingestion-endpoint"
     ]
    },
    "deleteinsightrules": {
@@ -19884,11 +19936,22 @@
      "insight-rule"
     ]
    },
+   "deleteintegration": {
+    "Resources": [
+     "integration"
+    ]
+   },
    "deletemetricstream": {
     "Resources": [
      "metric-stream"
     ]
    },
+   "deleteomnidashboard": {
+    "Resources": [
+     "omni-dashboard"
+    ]
+   },
+   "deleteomnithread": {},
    "deletepipelinerule": {
     "Resources": [
      "dataset"
@@ -19897,6 +19960,16 @@
    "deleteservicelevelobjective": {
     "Resources": [
      "slo"
+    ]
+   },
+   "deletespace": {
+    "Resources": [
+     "space"
+    ]
+   },
+   "deleteview": {
+    "Resources": [
+     "view"
     ]
    },
    "describealarmhistory": {
@@ -19935,11 +20008,28 @@
    "enabletopologydiscovery": {},
    "generatequery": {},
    "generatequeryresultssummary": {},
+   "getaccessgrant": {
+    "Resources": [
+     "access-grant"
+    ]
+   },
+   "getaccessprofile": {
+    "Resources": [
+     "access-profile"
+    ]
+   },
+   "getagentgraph": {},
    "getalarmmuterule": {
     "Resources": [
      "alarm-mute-rule"
     ]
    },
+   "getalert": {
+    "Resources": [
+     "alert"
+    ]
+   },
+   "getcontextgraph": {},
    "getdashboard": {
     "Resources": [
      "dashboard"
@@ -19950,11 +20040,37 @@
      "dataset"
     ]
    },
+   "getdomain": {
+    "Resources": [
+     "domain"
+    ]
+   },
+   "getdomainaccessgrantfororganization": {
+    "Resources": [
+     "organization-access-grant"
+    ]
+   },
+   "getdomainfororganization": {
+    "Resources": [
+     "organization-domain"
+    ]
+   },
+   "getingestionendpoint": {
+    "Resources": [
+     "ingestion-endpoint"
+    ]
+   },
    "getinsightrulereport": {
     "Resources": [
      "insight-rule"
     ]
    },
+   "getintegration": {
+    "Resources": [
+     "integration"
+    ]
+   },
+   "getintelligenceconfiguration": {},
    "getmetricdata": {
     "Resources": [
      "dataset"
@@ -19967,7 +20083,15 @@
     ]
    },
    "getmetricwidgetimage": {},
+   "getomnidashboard": {
+    "Resources": [
+     "omni-dashboard"
+    ]
+   },
+   "getomnithread": {},
    "getotelenrichment": {},
+   "getpreferences": {},
+   "getrecords": {},
    "getservice": {
     "Resources": [
      "service"
@@ -19983,16 +20107,38 @@
      "slo"
     ]
    },
+   "getspace": {
+    "Resources": [
+     "space"
+    ]
+   },
+   "getspacecredentials": {},
+   "getspacecredentialsfororganization": {},
+   "gettelemetryqueryresults": {},
    "gettopologydiscoverystatus": {},
    "gettopologymap": {},
+   "getview": {
+    "Resources": [
+     "view"
+    ]
+   },
+   "invokeintegration": {},
    "link": {},
+   "listaccessgrants": {},
+   "listaccessprofiles": {},
    "listalarmmuterules": {
     "Resources": [
      "alarm-mute-rule"
     ]
    },
+   "listalertcontributors": {},
+   "listalerts": {},
    "listdashboards": {},
+   "listdomainaccessgrantsfororganization": {},
+   "listdomains": {},
    "listentitiesformetric": {},
+   "listingestionendpoints": {},
+   "listintegrations": {},
    "listmanagedinsightrules": {},
    "listmetrics": {
     "Resources": [
@@ -20000,8 +20146,13 @@
     ]
    },
    "listmetricstreams": {},
+   "listomnidashboards": {},
+   "listomnithreads": {},
    "listservicelevelobjectives": {},
    "listservices": {},
+   "listspaceaccess": {},
+   "listspaces": {},
+   "listspacesfororganization": {},
    "listtagsforresource": {
     "Resources": [
      "alarm",
@@ -20014,6 +20165,9 @@
      "slo"
     ]
    },
+   "listtelemetryfields": {},
+   "listtelemetryquerysessions": {},
+   "listviews": {},
    "putalarmmuterule": {
     "Resources": [
      "alarm",
@@ -20036,6 +20190,7 @@
      "insight-rule"
     ]
    },
+   "putintelligenceconfiguration": {},
    "putlogalarm": {
     "Resources": [
      "alarm"
@@ -20063,6 +20218,8 @@
      "dataset"
     ]
    },
+   "querytraces": {},
+   "searchprincipals": {},
    "setalarmstate": {
     "Resources": [
      "alarm"
@@ -20073,13 +20230,19 @@
      "metric-stream"
     ]
    },
+   "startomnithreadsession": {},
    "startotelenrichment": {},
+   "starttelemetryquery": {},
+   "starttelemetryquerysession": {},
    "stopmetricstreams": {
     "Resources": [
      "metric-stream"
     ]
    },
    "stopotelenrichment": {},
+   "stoptelemetryquery": {},
+   "stoptelemetryquerysession": {},
+   "submitfeedback": {},
    "tagresource": {
     "Resources": [
      "alarm",
@@ -20104,13 +20267,76 @@
      "slo"
     ]
    },
+   "updateaccessprofile": {
+    "Resources": [
+     "access-profile"
+    ]
+   },
+   "updatealert": {
+    "Resources": [
+     "alert"
+    ]
+   },
+   "updatedomain": {
+    "Resources": [
+     "domain"
+    ]
+   },
+   "updatedomainfororganization": {
+    "Resources": [
+     "organization-domain"
+    ]
+   },
+   "updateingestionendpoint": {
+    "Resources": [
+     "ingestion-endpoint"
+    ]
+   },
+   "updateintegration": {
+    "Resources": [
+     "integration"
+    ]
+   },
+   "updateomnidashboard": {
+    "Resources": [
+     "omni-dashboard"
+    ]
+   },
+   "updateomnithread": {},
+   "updatepreferences": {},
    "updateservicelevelobjective": {
     "Resources": [
      "slo"
     ]
+   },
+   "updatespace": {
+    "Resources": [
+     "space"
+    ]
+   },
+   "updateview": {
+    "Resources": [
+     "view"
+    ]
    }
   },
   "Resources": {
+   "access-grant": {
+    "ARNFormats": [
+     "arn:${Partition}:cloudwatch:${Region}:${Account}:access-grant/.*"
+    ],
+    "ConditionKeys": [
+     "aws:ResourceTag/${TagKey}"
+    ]
+   },
+   "access-profile": {
+    "ARNFormats": [
+     "arn:${Partition}:cloudwatch:${Region}:${Account}:access-profile/.*"
+    ],
+    "ConditionKeys": [
+     "aws:ResourceTag/${TagKey}"
+    ]
+   },
    "alarm": {
     "ARNFormats": [
      "arn:${Partition}:cloudwatch:${Region}:${Account}:alarm:.*"
@@ -20122,6 +20348,14 @@
    "alarm-mute-rule": {
     "ARNFormats": [
      "arn:${Partition}:cloudwatch:${Region}:${Account}:alarm-mute-rule:.*"
+    ],
+    "ConditionKeys": [
+     "aws:ResourceTag/${TagKey}"
+    ]
+   },
+   "alert": {
+    "ARNFormats": [
+     "arn:${Partition}:cloudwatch:${Region}:${Account}:alert/.*"
     ],
     "ConditionKeys": [
      "aws:ResourceTag/${TagKey}"
@@ -20143,6 +20377,22 @@
      "aws:ResourceTag/${TagKey}"
     ]
    },
+   "domain": {
+    "ARNFormats": [
+     "arn:${Partition}:cloudwatch:${Region}:${Account}:domain/.*"
+    ],
+    "ConditionKeys": [
+     "aws:ResourceTag/${TagKey}"
+    ]
+   },
+   "ingestion-endpoint": {
+    "ARNFormats": [
+     "arn:${Partition}:cloudwatch:${Region}:${Account}:ingestion-endpoint/.*"
+    ],
+    "ConditionKeys": [
+     "aws:ResourceTag/${TagKey}"
+    ]
+   },
    "insight-rule": {
     "ARNFormats": [
      "arn:${Partition}:cloudwatch:${Region}:${Account}:insight-rule/.*"
@@ -20151,9 +20401,41 @@
      "aws:ResourceTag/${TagKey}"
     ]
    },
+   "integration": {
+    "ARNFormats": [
+     "arn:${Partition}:cloudwatch:${Region}:${Account}:integration/.*"
+    ],
+    "ConditionKeys": [
+     "aws:ResourceTag/${TagKey}"
+    ]
+   },
    "metric-stream": {
     "ARNFormats": [
      "arn:${Partition}:cloudwatch:${Region}:${Account}:metric-stream/.*"
+    ],
+    "ConditionKeys": [
+     "aws:ResourceTag/${TagKey}"
+    ]
+   },
+   "omni-dashboard": {
+    "ARNFormats": [
+     "arn:${Partition}:cloudwatch:${Region}:${Account}:omni-dashboard/.*"
+    ],
+    "ConditionKeys": [
+     "aws:ResourceTag/${TagKey}"
+    ]
+   },
+   "organization-access-grant": {
+    "ARNFormats": [
+     "arn:${Partition}:cloudwatch:${Region}:${Account}:organization-access-grant/.*"
+    ],
+    "ConditionKeys": [
+     "aws:ResourceTag/${TagKey}"
+    ]
+   },
+   "organization-domain": {
+    "ARNFormats": [
+     "arn:${Partition}:cloudwatch:${Region}:${Account}:organization-domain/.*"
     ],
     "ConditionKeys": [
      "aws:ResourceTag/${TagKey}"
@@ -20170,6 +20452,22 @@
    "slo": {
     "ARNFormats": [
      "arn:${Partition}:cloudwatch:${Region}:${Account}:slo/.*"
+    ],
+    "ConditionKeys": [
+     "aws:ResourceTag/${TagKey}"
+    ]
+   },
+   "space": {
+    "ARNFormats": [
+     "arn:${Partition}:cloudwatch:${Region}:${Account}:space/.*"
+    ],
+    "ConditionKeys": [
+     "aws:ResourceTag/${TagKey}"
+    ]
+   },
+   "view": {
+    "ARNFormats": [
+     "arn:${Partition}:cloudwatch:${Region}:${Account}:view/.*"
     ],
     "ConditionKeys": [
      "aws:ResourceTag/${TagKey}"
@@ -24755,6 +25053,9 @@
    },
    "createsecurityprofile": {
     "Resources": [
+     "application",
+     "contact-flow-module",
+     "hierarchy-group",
      "security-profile"
     ]
    },
@@ -25648,6 +25949,11 @@
      "instance"
     ]
    },
+   "listsecurityprofileaiagents": {
+    "Resources": [
+     "security-profile"
+    ]
+   },
    "listsecurityprofileapplications": {
     "Resources": [
      "security-profile"
@@ -26414,6 +26720,9 @@
    },
    "updatesecurityprofile": {
     "Resources": [
+     "application",
+     "contact-flow-module",
+     "hierarchy-group",
      "security-profile"
     ]
    },
@@ -26521,6 +26830,14 @@
    "ai-agent": {
     "ARNFormats": [
      "arn:${Partition}:wisdom:${Region}:${Account}:.*"
+    ],
+    "ConditionKeys": [
+     "aws:ResourceTag/${TagKey}"
+    ]
+   },
+   "application": {
+    "ARNFormats": [
+     "arn:${Partition}:app-integrations:${Region}:${Account}:application/.*"
     ],
     "ConditionKeys": [
      "aws:ResourceTag/${TagKey}"
@@ -63823,6 +64140,11 @@
      "log-group"
     ]
    },
+   "integratewithdataset": {
+    "Resources": [
+     "log-group"
+    ]
+   },
    "integratewiths3table": {
     "Resources": [
      "log-group"
@@ -71356,6 +71678,334 @@
   },
   "Resources": {}
  },
+ "network-security-manager": {
+  "Actions": {
+   "createdeployment": {
+    "Resources": [
+     "policy",
+     "policy-snapshot",
+     "scope",
+     "scope-snapshot"
+    ]
+   },
+   "createdeploymentsnapshot": {
+    "Resources": [
+     "deployment"
+    ]
+   },
+   "createpolicy": {
+    "Resources": [
+     "rule",
+     "rule-snapshot",
+     "template",
+     "template-snapshot"
+    ]
+   },
+   "createpolicysnapshot": {
+    "Resources": [
+     "policy"
+    ]
+   },
+   "createrule": {},
+   "createrulesnapshot": {
+    "Resources": [
+     "rule"
+    ]
+   },
+   "createscope": {},
+   "createscopesnapshot": {
+    "Resources": [
+     "scope"
+    ]
+   },
+   "createtemplate": {
+    "Resources": [
+     "rule",
+     "rule-snapshot"
+    ]
+   },
+   "createtemplatesnapshot": {
+    "Resources": [
+     "template"
+    ]
+   },
+   "deleteadminaccount": {},
+   "deletedeployment": {
+    "Resources": [
+     "deployment",
+     "deployment-snapshot"
+    ]
+   },
+   "deletepolicy": {
+    "Resources": [
+     "policy",
+     "policy-snapshot"
+    ]
+   },
+   "deleterule": {
+    "Resources": [
+     "rule",
+     "rule-snapshot"
+    ]
+   },
+   "deletescope": {
+    "Resources": [
+     "scope",
+     "scope-snapshot"
+    ]
+   },
+   "deletetemplate": {
+    "Resources": [
+     "template",
+     "template-snapshot"
+    ]
+   },
+   "generateruleconfiguration": {},
+   "getadminaccount": {},
+   "getdeployment": {
+    "Resources": [
+     "deployment",
+     "deployment-snapshot"
+    ]
+   },
+   "getpolicy": {
+    "Resources": [
+     "policy",
+     "policy-snapshot"
+    ]
+   },
+   "getrule": {
+    "Resources": [
+     "rule",
+     "rule-snapshot"
+    ]
+   },
+   "getscope": {
+    "Resources": [
+     "scope",
+     "scope-snapshot"
+    ]
+   },
+   "gettemplate": {
+    "Resources": [
+     "template",
+     "template-snapshot"
+    ]
+   },
+   "listadminaccounts": {},
+   "listaggregateresourcesynchronizationstatuses": {},
+   "listdeployments": {},
+   "listdeploymentsnapshots": {
+    "Resources": [
+     "deployment"
+    ]
+   },
+   "listpolicies": {},
+   "listpolicysnapshots": {
+    "Resources": [
+     "policy"
+    ]
+   },
+   "listresourceassociations": {
+    "Resources": [
+     "deployment",
+     "deployment-snapshot",
+     "policy",
+     "policy-snapshot",
+     "rule",
+     "rule-snapshot",
+     "scope",
+     "scope-snapshot",
+     "template",
+     "template-snapshot"
+    ]
+   },
+   "listresourcesynchronizationstatuses": {
+    "Resources": [
+     "deployment",
+     "deployment-snapshot"
+    ]
+   },
+   "listrules": {},
+   "listrulesnapshots": {
+    "Resources": [
+     "rule"
+    ]
+   },
+   "listscopes": {},
+   "listscopesnapshots": {
+    "Resources": [
+     "scope"
+    ]
+   },
+   "listtagsforresource": {
+    "Resources": [
+     "deployment",
+     "deployment-snapshot",
+     "policy",
+     "policy-snapshot",
+     "rule",
+     "rule-snapshot",
+     "scope",
+     "scope-snapshot",
+     "template",
+     "template-snapshot"
+    ]
+   },
+   "listtemplates": {},
+   "listtemplatesnapshots": {
+    "Resources": [
+     "template"
+    ]
+   },
+   "putadminaccount": {},
+   "tagresource": {
+    "Resources": [
+     "deployment",
+     "deployment-snapshot",
+     "policy",
+     "policy-snapshot",
+     "rule",
+     "rule-snapshot",
+     "scope",
+     "scope-snapshot",
+     "template",
+     "template-snapshot"
+    ]
+   },
+   "untagresource": {
+    "Resources": [
+     "deployment",
+     "deployment-snapshot",
+     "policy",
+     "policy-snapshot",
+     "rule",
+     "rule-snapshot",
+     "scope",
+     "scope-snapshot",
+     "template",
+     "template-snapshot"
+    ]
+   },
+   "updatedeployment": {
+    "Resources": [
+     "deployment",
+     "policy",
+     "policy-snapshot",
+     "scope",
+     "scope-snapshot"
+    ]
+   },
+   "updatepolicy": {
+    "Resources": [
+     "policy",
+     "rule",
+     "rule-snapshot",
+     "template",
+     "template-snapshot"
+    ]
+   },
+   "updaterule": {
+    "Resources": [
+     "rule"
+    ]
+   },
+   "updatescope": {
+    "Resources": [
+     "scope"
+    ]
+   },
+   "updatetemplate": {
+    "Resources": [
+     "rule",
+     "rule-snapshot",
+     "template"
+    ]
+   }
+  },
+  "Resources": {
+   "deployment": {
+    "ARNFormats": [
+     "arn:${Partition}:network-security-manager:${Region}:${Account}:deployment:.*"
+    ],
+    "ConditionKeys": [
+     "aws:ResourceTag/${TagKey}"
+    ]
+   },
+   "deployment-snapshot": {
+    "ARNFormats": [
+     "arn:${Partition}:network-security-manager:${Region}:${Account}:deployment:.*"
+    ],
+    "ConditionKeys": [
+     "aws:ResourceTag/${TagKey}"
+    ]
+   },
+   "policy": {
+    "ARNFormats": [
+     "arn:${Partition}:network-security-manager:${Region}:${Account}:policy:.*"
+    ],
+    "ConditionKeys": [
+     "aws:ResourceTag/${TagKey}"
+    ]
+   },
+   "policy-snapshot": {
+    "ARNFormats": [
+     "arn:${Partition}:network-security-manager:${Region}:${Account}:policy:.*"
+    ],
+    "ConditionKeys": [
+     "aws:ResourceTag/${TagKey}"
+    ]
+   },
+   "rule": {
+    "ARNFormats": [
+     "arn:${Partition}:network-security-manager:${Region}:${Account}:rule:.*"
+    ],
+    "ConditionKeys": [
+     "aws:ResourceTag/${TagKey}"
+    ]
+   },
+   "rule-snapshot": {
+    "ARNFormats": [
+     "arn:${Partition}:network-security-manager:${Region}:${Account}:rule:.*"
+    ],
+    "ConditionKeys": [
+     "aws:ResourceTag/${TagKey}"
+    ]
+   },
+   "scope": {
+    "ARNFormats": [
+     "arn:${Partition}:network-security-manager:${Region}:${Account}:scope:.*"
+    ],
+    "ConditionKeys": [
+     "aws:ResourceTag/${TagKey}"
+    ]
+   },
+   "scope-snapshot": {
+    "ARNFormats": [
+     "arn:${Partition}:network-security-manager:${Region}:${Account}:scope:.*"
+    ],
+    "ConditionKeys": [
+     "aws:ResourceTag/${TagKey}"
+    ]
+   },
+   "template": {
+    "ARNFormats": [
+     "arn:${Partition}:network-security-manager:${Region}:${Account}:template:.*"
+    ],
+    "ConditionKeys": [
+     "aws:ResourceTag/${TagKey}"
+    ]
+   },
+   "template-snapshot": {
+    "ARNFormats": [
+     "arn:${Partition}:network-security-manager:${Region}:${Account}:template:.*"
+    ],
+    "ConditionKeys": [
+     "aws:ResourceTag/${TagKey}"
+    ]
+   }
+  }
+ },
  "networkflowmonitor": {
   "Actions": {
    "createmonitor": {
@@ -72942,6 +73592,11 @@
      "organization-centralization-rule"
     ]
    },
+   "createdatasetintegration": {
+    "Resources": [
+     "dataset-integration"
+    ]
+   },
    "creates3tableintegration": {
     "Resources": [
      "s3tableintegration"
@@ -72965,6 +73620,11 @@
    "deletecentralizationrulefororganization": {
     "Resources": [
      "organization-centralization-rule"
+    ]
+   },
+   "deletedatasetintegration": {
+    "Resources": [
+     "dataset-integration"
     ]
    },
    "deletes3tableintegration": {
@@ -72992,6 +73652,11 @@
      "organization-centralization-rule"
     ]
    },
+   "getdatasetintegration": {
+    "Resources": [
+     "dataset-integration"
+    ]
+   },
    "gets3tableintegration": {
     "Resources": [
      "s3tableintegration"
@@ -73016,11 +73681,13 @@
     ]
    },
    "listcentralizationrulesfororganization": {},
+   "listdatasetintegrations": {},
    "listresourcetelemetry": {},
    "listresourcetelemetryfororganization": {},
    "lists3tableintegrations": {},
    "listtagsforresource": {
     "Resources": [
+     "dataset-integration",
      "organization-centralization-rule",
      "organization-telemetry-rule",
      "s3tableintegration",
@@ -73039,6 +73706,7 @@
    "stoptelemetryevaluationfororganization": {},
    "tagresource": {
     "Resources": [
+     "dataset-integration",
      "organization-centralization-rule",
      "organization-telemetry-rule",
      "s3tableintegration",
@@ -73049,6 +73717,7 @@
    "testtelemetrypipeline": {},
    "untagresource": {
     "Resources": [
+     "dataset-integration",
      "organization-centralization-rule",
      "organization-telemetry-rule",
      "s3tableintegration",
@@ -73059,6 +73728,11 @@
    "updatecentralizationrulefororganization": {
     "Resources": [
      "organization-centralization-rule"
+    ]
+   },
+   "updatedatasetintegration": {
+    "Resources": [
+     "dataset-integration"
     ]
    },
    "updatetelemetrypipeline": {
@@ -73079,6 +73753,14 @@
    "validatetelemetrypipelineconfiguration": {}
   },
   "Resources": {
+   "dataset-integration": {
+    "ARNFormats": [
+     "arn:${Partition}:observabilityadmin:${Region}:${Account}:dataset-integration/.*"
+    ],
+    "ConditionKeys": [
+     "aws:ResourceTag/${TagKey}"
+    ]
+   },
    "organization-centralization-rule": {
     "ARNFormats": [
      "arn:${Partition}:observabilityadmin:${Region}:${Account}:organization-centralization-rule/.*"
@@ -94852,6 +95534,11 @@
      "AgentSpace"
     ]
    },
+   "batchgetvalidationruns": {
+    "Resources": [
+     "AgentSpace"
+    ]
+   },
    "batchupdatesecurityrequirements": {
     "Resources": [
      "SecurityRequirementPack"
@@ -95038,6 +95725,11 @@
      "AgentSpace"
     ]
    },
+   "listdiscovereddomains": {
+    "Resources": [
+     "AgentSpace"
+    ]
+   },
    "listdiscoveredendpoints": {
     "Resources": [
      "AgentSpace"
@@ -95142,6 +95834,11 @@
      "AgentSpace"
     ]
    },
+   "startvalidationrun": {
+    "Resources": [
+     "AgentSpace"
+    ]
+   },
    "stopcodereviewjob": {
     "Resources": [
      "AgentSpace"
@@ -95193,6 +95890,11 @@
     ]
    },
    "updatecodereview": {
+    "Resources": [
+     "AgentSpace"
+    ]
+   },
+   "updatediscovereddomains": {
     "Resources": [
      "AgentSpace"
     ]
@@ -98466,6 +99168,7 @@
      "SenderId"
     ]
    },
+   "listavailablephonenumbers": {},
    "listconfigurationsets": {},
    "listnotifycountries": {},
    "listpooloriginationidentities": {
@@ -105077,12 +105780,18 @@
  },
  "user-subscriptions": {
   "Actions": {
+   "cancelpurchasesession": {},
+   "confirmpurchasesession": {},
    "createclaim": {},
    "createclaimaddon": {},
+   "createpurchasesession": {},
+   "createupdateplanpreview": {},
    "deleteautotopuprule": {},
    "deleteclaim": {},
    "getautotopuprule": {},
+   "getcurrentplandetails": {},
    "geteffectiveusagelimit": {},
+   "getpurchasesession": {},
    "getusagelimithistory": {},
    "listapplicationclaims": {},
    "listclaimaddons": {},
@@ -107208,7 +107917,9 @@
      "rulegroup",
      "webacl"
     ]
-   }
+   },
+   "validatenetworksecuritymanagerruleconfiguration": {},
+   "validatenetworksecuritymanagerwebaclconfiguration": {}
   },
   "Resources": {
    "agentcore-gateway": {
